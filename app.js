@@ -133,7 +133,7 @@ const social = s => {
 };
 $('#about').innerHTML = `<div class="bio"><h2>${esc(A.title)}</h2>${A.text.map(t => `<p>${esc(t)}</p>`).join('')}
   ${S.email ? `<a class="btn main" href="${mail}">${esc(S.email)}</a>` : ''}</div>
-  ${list('Highlights', A.highlights, 'accepted')}${jobs('Experience', A.experience)}${list('More builds', A.builds, 'code')}${block('Team', A.team, t => row(t, 'people', t.name, t.role, '', t.text))}${jobs('Education', A.education, 'school')}${list('Certificates', A.certificates, 'seal')}
+  ${list('Highlights', A.highlights, 'accepted')}${jobs('Experience', A.experience)}${list('More builds', A.builds, 'code')}${block('Team', A.team, t => row(t, 'people', t.name, t.role, t.job, t.text)).replace('class="block"', 'class="block team"')}${jobs('Education', A.education, 'school')}${list('Certificates', A.certificates, 'seal')}
   ${A.tools?.length ? `<div class="block"><h3>Tools</h3><ul class="tools">${A.tools.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
   ${A.offTheClock ? `<div class="block"><h3>Off the clock</h3><p>${esc(A.offTheClock)}</p></div>` : ''}
   ${S.socials?.some(s => s.handle) ? `<div class="block"><h3>Find me</h3><div class="socials">${S.socials.filter(s => s.handle).map(social).join('')}</div></div>` : ''}`;

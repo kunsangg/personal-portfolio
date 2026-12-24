@@ -6,18 +6,10 @@ window.SITE = {
 
   // The floating tiles. Put each official logo file in images/logos and write its path in logo,
   // e.g. logo: "images/logos/claude.svg". Until then the tile shows the name.
-  aiTools: [
-    { name: "Claude", logo: "images/logos/claude.png", rounded: true },
-    { name: "ChatGPT", logo: "images/logos/chatgpt.png" },
-    { name: "Dio", logo: "images/project-logos/dio-tile.svg" },
-  ],
+  aiTools: [],
 
   // Cursors that wander the page like people editing with you. "says" is what they sometimes comment. [] removes them.
-  peers: [
-    { name: "Claude", says: ["Build passed", "Cleaner now"] },
-    { name: "ChatGPT", says: ["Another idea", "Try this line"] },
-    { name: "Dio", says: ["Listening", "Reminder set"] },
-  ],
+  peers: [],
 
   name: "Kunsang Dorjay",
   email: "founder@teoor.tech",
@@ -76,9 +68,9 @@ window.SITE = {
       { mark: "images/logos/inquisitech.png", tile: "#5a52bf", fit: "106%", place: "InQuisiTech", role: "User Experience Design Intern", years: "Sep to Dec 2025", url: "images/certificates/inquisitive-mindspace.jpg", text: "Designed interfaces for live projects and took responsive layouts from brief to handoff." },
     ],
     team: [
-      { mark: "images/logos/claude.png", fit: "100%", name: "Claude", role: "Code", text: "Builds and reviews with me, from first prototype to final fix." },
-      { mark: "images/logos/chatgpt.png", tile: "#ffffff", fit: "58%", name: "ChatGPT", role: "Ideas", text: "Where I think out loud, question a plan and find the words." },
-      { mark: "images/project-logos/dio.svg", tile: "#5b3be8", name: "Dio", role: "Voice assistant", text: "My own personal voice assistant. I talk, Dio listens." },
+      { mark: "images/logos/claude.png", fit: "100%", name: "Claude", role: "Code", job: "Coding partner", text: "Builds and reviews with me, from first prototype to final fix." },
+      { mark: "images/logos/chatgpt.png", tile: "#ffffff", fit: "58%", name: "ChatGPT", role: "Ideas", job: "Thinking partner", text: "Where I think out loud, question a plan and find the words." },
+      { mark: "images/project-logos/dio.svg", tile: "#5b3be8", name: "Dio", role: "Voice assistant", job: "Always on call", text: "My own personal voice assistant. I talk, Dio listens." },
     ],
     builds: [
       { mark: "images/project-logos/fitcritique.svg", tile: "#e5483a", title: "FitCritique", text: "My CS50 capstone. Upload an outfit and an AI stylist scores it and suggests changes.", url: "https://github.com/kunsangg/CS50-s---CapStone-Fitcritique" },
@@ -98,7 +90,7 @@ window.SITE = {
       { mark: "images/logos/tata.png", tile: "#ffffff", fit: "70%", title: "Cybersecurity Analyst", text: "Tata job simulation, Forage, 2025", url: "images/certificates/tata-cybersecurity.jpg" },
       { mark: "images/logos/deloitte.png", tile: "#000000", fit: "104%", title: "Cyber", text: "Deloitte Australia job simulation, Forage, 2025", url: "images/certificates/deloitte-cyber.jpg" },
     ],
-    tools: ["Figma", "React", "TypeScript", "Next.js", "Python", "FastAPI", "Flutter", "GSAP"],
+    tools: [],
     offTheClock: "",
   },
 

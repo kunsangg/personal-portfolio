@@ -297,3 +297,8 @@ a.line:hover{background:var(--panel)}a.line:hover .badge{transform:rotate(-4deg)
 .badge{position:relative}.badge img{position:absolute;left:50%;top:50%;translate:-50% -50%;max-width:none}
 /* Social logos */
 .mark{width:44px;height:44px;border-radius:12px;overflow:hidden}.social{padding:12px 14px;gap:13px}
+/* Team: roomy boxes */
+.team .lines{display:grid;gap:14px;max-width:520px}
+.team .line{margin:0;padding:24px 22px;min-height:186px;align-content:center;border-radius:24px;background:var(--panel);box-shadow:var(--edge),var(--shadow)}
+.team .what b{font-size:20px}.team .what .sub{color:var(--muted);font-weight:400;font-size:16px}.team .what .txt{color:var(--text);font-size:16px;line-height:1.55;margin-top:10px}
+@media(max-width:760px){.team .lines{max-width:none}.team .line{padding:20px 18px;min-height:0}}
