@@ -185,7 +185,7 @@ body.handling,body.handling *{cursor:none!important}
 .meta b{justify-self:start}
 
 /* AI tool tiles */
-.tile{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;cursor:grab;touch-action:none;user-select:none;transition:translate .8s var(--boing),rotate .8s var(--boing);z-index:1}
+.tile{--mid:-50%;position:absolute;left:var(--x);top:var(--y);translate:var(--mid) var(--mid);cursor:grab;touch-action:none;user-select:none;transition:translate .8s var(--boing),rotate .8s var(--boing);z-index:1}
 .tile.held{cursor:grabbing;transition:none;z-index:3}
 .tilebox{display:flex;align-items:center;gap:12px;padding:15px 20px;border-radius:18px;background:#fff;color:#141413;box-shadow:0 0 0 1px #1414130f,0 18px 36px -20px #14141359;font-size:21px;font-weight:600;letter-spacing:-.025em;line-height:1;animation:pop2 .7s calc(.7s + var(--i)*.12s) var(--spring) both,bob 6s calc(var(--i)*-1.9s) ease-in-out infinite alternate}
 .tilebox img{width:30px;height:30px;object-fit:contain}
@@ -202,7 +202,7 @@ a.social:hover{transform:translateY(-3px)}a.social:active{transform:scale(.97)}
 .mark img{width:22px;height:22px;object-fit:contain}
 .social b{display:block;font-size:15px;font-weight:600;line-height:1.25}.social small{display:block;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.social>span:last-child{min-width:0}
 .social.empty{background:none;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text) 18%,transparent)}
-@media(max-width:760px){.tile{left:var(--px);top:var(--py)}.tilebox{font-size:17px;padding:12px 15px;border-radius:15px}.about{padding-top:110px}.socials{grid-template-columns:1fr}}
+@media(max-width:760px){.tilebox{font-size:17px;padding:12px 15px;border-radius:15px}.about{padding-top:110px}.socials{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.tilebox{animation:none}}
 
 /* Linked lists in About */
@@ -302,3 +302,14 @@ a.line:hover{background:var(--panel)}a.line:hover .badge{transform:rotate(-4deg)
 .team .line{margin:0;padding:24px 22px;min-height:186px;align-content:center;border-radius:24px;background:var(--panel);box-shadow:var(--edge),var(--shadow)}
 .team .what b{font-size:20px}.team .what .sub{color:var(--muted);font-weight:400;font-size:16px}.team .what .txt{color:var(--text);font-size:16px;line-height:1.55;margin-top:10px}
 @media(max-width:760px){.team .lines{max-width:none}.team .line{padding:20px 18px;min-height:0}}
+/* Phones: floating tiles sit in their own staggered shelf */
+.shelf{display:flex;flex-direction:column;gap:16px;width:100%;margin:auto 0;padding:26px 0}
+.shelf .tile{--mid:0px;position:relative;left:auto;top:auto;width:max-content;max-width:100%}
+.shelf .tile:nth-child(1){align-self:flex-start}.shelf .tile:nth-child(2){align-self:flex-end}.shelf .tile:nth-child(3){align-self:flex-start;margin-left:12%}
+.shelf .tilebox{white-space:nowrap;animation-name:pop2,bobsmall}
+@keyframes bobsmall{from{transform:translateY(-3px) rotate(-1deg)}to{transform:translateY(3px) rotate(1deg)}}
+@media(max-width:760px){[data-palette=founder] .shelf+.headline{margin-top:0}}
+@media(max-width:760px) and (max-height:700px){.shelf{gap:11px;padding:18px 0}.shelf .tilebox{font-size:15px;padding:9px 13px}.shelf .tilebox img{width:24px;height:24px}}
+/* Short, wide windows: size the headline by height too, and drop the tiles when there is no room for them */
+@media(min-width:761px){[data-palette=founder] .headline{font-size:clamp(46px,min(9.6vw,15vh),136px)}}
+@media(min-width:761px) and (max-height:600px){.tile{display:none}}
