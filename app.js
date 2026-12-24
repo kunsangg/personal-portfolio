@@ -127,7 +127,7 @@ const list = (title, items, icon) => block(title, items, x => row(x, icon, x.tit
 const BASE = { GitHub: 'https://github.com/', Instagram: 'https://www.instagram.com/', X: 'https://x.com/', LinkedIn: 'https://www.linkedin.com/in/' };
 const social = s => {
   const full = /^https?:/.test(s.handle), id = full ? s.handle.replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop() : s.handle.replace(/^@/, '');
-  const icon = s.logo ? `<span class="mark"><img src="${esc(s.logo)}" alt=""></span>` : '';
+  const icon = s.logo ? `<span class="mark"><img src="${esc(s.logo)}" alt=""${s.fit ? ` style="width:${esc(s.fit)};height:${esc(s.fit)}"` : ''}></span>` : '';
   const text = `<span><b>${esc(s.site)}</b><small>${id ? (s.site === 'LinkedIn' ? '' : '@') + esc(id) : 'Add your handle'}</small></span>`;
   return id ? `<a class="social" href="${esc(full ? s.handle : (BASE[s.site] || '') + id)}" target="_blank" rel="noopener me">${icon}${text}</a>` : `<div class="social empty">${icon}${text}</div>`;
 };

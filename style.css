@@ -295,3 +295,5 @@ a.line:hover{background:var(--panel)}a.line:hover .badge{transform:rotate(-4deg)
 @media(max-width:760px){.line{grid-template-columns:56px 1fr}.badge{width:56px;height:56px;border-radius:16px}}
 /* Centre logos in their badge, including ones shown larger than it */
 .badge{position:relative}.badge img{position:absolute;left:50%;top:50%;translate:-50% -50%;max-width:none}
+/* Social logos */
+.mark{width:44px;height:44px;border-radius:12px;overflow:hidden}.social{padding:12px 14px;gap:13px}

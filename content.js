@@ -104,9 +104,9 @@ window.SITE = {
 
   // Your handle, like "yourname", or a full link. Empty ones stay hidden. Logos work the same way as the tiles above.
   socials: [
-    { site: "LinkedIn", handle: "kunsangdorjay", logo: "" },
-    { site: "GitHub", handle: "kunsangg", logo: "" },
-    { site: "Instagram", handle: "kunsangdorjay01", logo: "" },
+    { site: "LinkedIn", handle: "kunsangdorjay", logo: "images/logos/linkedin.png", fit: "100%" },
+    { site: "GitHub", handle: "kunsangg", logo: "images/logos/github.png", fit: "72%" },
+    { site: "Instagram", handle: "kunsangdorjay", logo: "images/logos/instagram.png", fit: "100%" },
     { site: "X", handle: "", logo: "" },
   ],
 };
