@@ -1,4 +1,4 @@
-/* AI tool tiles: they float in the intro. Drag one and it springs back. */
+/* Floating tiles in the intro. Drag one and it springs back, tap one to open its case study. */
 (() => {
 const hero = document.getElementById('home'), list = window.SITE?.aiTools || [];
 const SPOTS = [[20, 25], [49, 18], [79, 34]], PHONE = [[25, 21], [70, 27], [36, 35]];
@@ -10,9 +10,9 @@ list.slice(0, 3).forEach((t, i) => {
   const n = document.createElement('span'); n.textContent = t.name; box.append(n); el.append(box); hero.append(el);
   el.addEventListener('pointerdown', e => {
     if (e.button || document.body.classList.contains('noting')) return;
-    e.preventDefault(); el.setPointerCapture(e.pointerId); el.classList.add('held'); const x = e.clientX, y = e.clientY;
-    el.onpointermove = m => { el.style.translate = `calc(-50% + ${m.clientX - x}px) calc(-50% + ${m.clientY - y}px)`; el.style.rotate = Math.max(-14, Math.min(14, (m.clientX - x) / 14)) + 'deg' };
-    el.onpointerup = el.onpointercancel = () => { el.onpointermove = el.onpointerup = el.onpointercancel = null; el.classList.remove('held'); el.style.translate = el.style.rotate = '' };
+    e.preventDefault(); el.setPointerCapture(e.pointerId); el.classList.add('held'); const x = e.clientX, y = e.clientY; let moved = false;
+    el.onpointermove = m => { if (Math.hypot(m.clientX - x, m.clientY - y) > 6) moved = true; el.style.translate = `calc(-50% + ${m.clientX - x}px) calc(-50% + ${m.clientY - y}px)`; el.style.rotate = Math.max(-14, Math.min(14, (m.clientX - x) / 14)) + 'deg' };
+    el.onpointerup = el.onpointercancel = u => { if (!moved && u.type === 'pointerup' && t.project) location.hash = '#/' + t.project; el.onpointermove = el.onpointerup = el.onpointercancel = null; el.classList.remove('held'); el.style.translate = el.style.rotate = '' };
   });
 });
 })();

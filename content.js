@@ -6,7 +6,11 @@ window.SITE = {
 
   // The floating tiles. Put each official logo file in images/logos and write its path in logo,
   // e.g. logo: "images/logos/claude.svg". Until then the tile shows the name.
-  aiTools: [],
+  aiTools: [
+    { name: "Deexen AI", logo: "images/project-logos/deexen-mark.png", project: "deexen-ai" },
+    { name: "Nagi Research", logo: "images/project-logos/nagi.png", project: "nagi" },
+    { name: "Teoor", logo: "images/project-logos/teoor-icon.png", rounded: true, project: "teoor" },
+  ],
 
   // Cursors that wander the page like people editing with you. "says" is what they sometimes comment. [] removes them.
   peers: [],
