@@ -73,7 +73,7 @@ window.SITE = {
       { mark: "images/project-logos/teoor-icon.png", tile: "#100f0f", fit: "100%", place: "Teoor", role: "Founder & CEO", years: "Oct 2026 to now", url: "https://www.teoor.tech", text: "Leading product, talking to CA firms across India and building a seven-person team across India and Indonesia." },
       { mark: "images/project-logos/nagi.png", tile: "#eaf3fd", place: "Nagi", role: "Founder, built solo", years: "Jun 2026 to now", url: "https://nagiai.vercel.app", text: "An AI research tool that finds the papers that matter and helps students understand them. Piloting at SMIT." },
       { mark: "images/project-logos/deexen-ai.png", tile: "#ffffff", fit: "82%", place: "Deexen AI", role: "Founder, at 19", years: "Jan to Jun 2026", url: "https://github.com/kunsangg/deexen-ai", text: "Set the product vision and technical direction for an AI-powered code editor, and led the team building it." },
-      { icon: "IQ", place: "InQuisiTech", role: "User Experience Design Intern", years: "Sep to Dec 2025", url: "images/certificates/inquisitive-mindspace.jpg", text: "Designed interfaces for live projects and took responsive layouts from brief to handoff." },
+      { mark: "images/logos/inquisitech.png", tile: "#5a52bf", fit: "106%", place: "InQuisiTech", role: "User Experience Design Intern", years: "Sep to Dec 2025", url: "images/certificates/inquisitive-mindspace.jpg", text: "Designed interfaces for live projects and took responsive layouts from brief to handoff." },
     ],
     team: [
       { mark: "images/logos/claude.png", fit: "100%", name: "Claude", role: "Code", text: "Builds and reviews with me, from first prototype to final fix." },
